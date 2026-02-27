@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Purple">#673AB7</color>
+
+    <color name="Black">#000000</color>
+    <color name="White">#FEFEFE</color>
+    <color name="Green">#41D166</color>
+    <color name="RichBlack">#08131C</color>
+    <color name="CoolGrey">#71797F</color>
+    <color name="AshGrey">#ABBCC1</color>
+    <color name="Platinum">#D9DFE1</color>
+    <color name="Red">#FF0000</color>
+
+    <color name="Rich_black">#000000</color>
+    <color name="Cool_grey">#8C92AC</color>
+    <color name="Ash_gray">#B2BEB5</color>
+    <color name="Strange_gray">#ECECF2</color>
+
+    <color name="Blue">#2196F3</color>
+
+    <color name="status_bar_color">#F6F5F8</color>
+    
+    <color name="grey_white">#F6F5F8</color>
+</resources>

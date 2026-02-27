@@ -1,0 +1,327 @@
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".login.RegisterFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Registrazione"
+            android:textSize="18sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="4dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/dw_rounded_bar_empty" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="4dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/dw_rounded_bar" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="5"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleziona le tue discipline preferite"
+            android:textSize="18sp"
+            android:padding="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="4dp"
+                    android:background="@drawable/bg_disciplina_non_selezionata"
+                    android:id="@+id/camminata"
+                    android:src="@drawable/ic_camminata" />
+
+                <TextView
+                    style="@style/NavbarText"
+                    android:text="Camminata"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                                         android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="4dp"
+                    android:id="@+id/corsa"
+                    android:background="@drawable/bg_disciplina_non_selezionata"
+                    android:src="@drawable/ic_attivita" />
+
+                <TextView
+                    style="@style/NavbarText"
+                    android:text="Corsa"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                                         android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="4dp"
+                    android:id="@+id/ciclismo"
+                    android:background="@drawable/bg_disciplina_non_selezionata"
+                    android:src="@drawable/ic_ciclismo" />
+
+                <TextView
+                    style="@style/NavbarText"
+                    android:text="Ciclismo"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+           
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                                         android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="2dp"
+                    android:id="@+id/calcio"
+                    android:background="@drawable/bg_disciplina_non_selezionata"
+                    android:src="@drawable/ic_calcio" />
+
+                <TextView
+                    style="@style/NavbarText"
+                    android:text="Calcio"/>
+
+            </LinearLayout>
+
+           
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                                         android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="2dp"
+                    android:id="@+id/pallacanestro"
+                    android:background="@drawable/bg_disciplina_non_selezionata"
+                    android:src="@drawable/ic_basket" />
+
+                <TextView
+                    style="@style/NavbarText"
+                    android:text="Pallacanestro" />
+
+            </LinearLayout>
+
+           
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                                         android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="2dp"
+                    android:id="@+id/pallavolo"
+                    android:background="@drawable/bg_disciplina_non_selezionata"
+                    android:src="@drawable/ic_pallavolo" />
+
+                <TextView
+                    style="@style/NavbarText"
+                    android:text="Pallavolo"/>
+
+            </LinearLayout>
+
+           
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+           
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                                         android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="4dp"
+                    android:id="@+id/tennis"
+                    android:background="@drawable/bg_disciplina_non_selezionata"
+                    android:src="@drawable/ic_tennis" />
+
+                <TextView
+                    style="@style/NavbarText"
+                    android:text="Tennis"/>
+
+            </LinearLayout>
+
+           
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                                         android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="4dp"
+                    android:id="@+id/nuoto"
+                    android:background="@drawable/bg_disciplina_non_selezionata"
+                    android:src="@drawable/ic_nuoto" />
+
+                <TextView
+                    style="@style/NavbarText"
+                    android:text="Nuoto"/>
+
+            </LinearLayout>
+
+           
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                                         android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="4dp"
+                    android:id="@+id/pesi"
+                    android:background="@drawable/bg_disciplina_non_selezionata"
+                    android:src="@drawable/ic_pesi" />
+
+                <TextView
+                    style="@style/NavbarText"
+                    android:text="Pesi"/>
+
+            </LinearLayout>
+
+           
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnAnnulla"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="@color/Ash_gray"
+                android:layout_margin="12sp"
+                android:text="Annulla" />
+
+            <Button
+                android:id="@+id/btnConferma"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="@color/Rich_black"
+                android:layout_margin="12sp"
+                android:text="Conferma" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvBackToLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Salta per ora"
+            android:textColor="@color/Rich_black"
+            android:textSize="14sp"
+            android:layout_gravity="end"
+            android:layout_marginRight="12dp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="5"/>
+
+    </LinearLayout>
+
+</FrameLayout>

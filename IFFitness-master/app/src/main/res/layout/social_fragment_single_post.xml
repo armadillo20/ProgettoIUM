@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true"
+    tools:context=".social.SinglePostFragment">
+
+    <LinearLayout
+        android:id="@+id/single_post"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="8dp">
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="20dp"
+                android:layout_marginEnd="8dp">
+                <ImageView
+                    android:id="@+id/profilePic"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+
+                    android:contentDescription="Foto profilo"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_account" />
+
+            </androidx.cardview.widget.CardView>
+
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/userNameSinglePost"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="utente"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"/>
+
+                <TextView
+                    android:id="@+id/activity"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="activity"
+                    android:textColor="#777777"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/daysAgoSinglePost"
+                style="@style/upper_post_text"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="2 giorni fa"
+                android:paddingStart="5dp"
+                android:textAlignment="viewEnd">
+            </TextView>
+
+            <ImageView
+                android:id="@+id/optionsButton2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Menu"
+                android:src="@drawable/ic_dots"
+                android:clickable="true"/>
+        </LinearLayout>
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPager"
+            android:layout_width="match_parent"
+            android:layout_height="300dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="8dp">
+
+            <ImageButton
+                android:id="@+id/btn_like"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:padding="3dp"
+                android:contentDescription="Cuore"
+                app:srcCompat="@drawable/ic_heart"
+                android:scaleType="fitCenter"
+                android:background="@android:color/transparent"
+                />
+
+            <TextView
+                android:id="@+id/numLike"
+                android:layout_width="40dp"
+                android:layout_height="match_parent"
+                android:paddingStart="3dp"
+                android:text="sex"
+                android:gravity="center_vertical"
+                android:clickable="true"
+                android:focusable="true">
+            </TextView>
+
+            <ImageButton
+                android:id="@+id/btn_comment"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:padding="3dp"
+                android:contentDescription="Commenti"
+                app:srcCompat="@drawable/ic_comment"
+                android:scaleType="fitCenter"
+                android:background="@android:color/transparent"
+                />
+
+            <TextView
+                android:id="@+id/numCommenti"
+                android:layout_width="40dp"
+                android:layout_height="match_parent"
+                android:paddingStart="3dp"
+                android:text="sex"
+                android:gravity="center_vertical"
+                android:clickable="true"
+                android:focusable="true">
+            </TextView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/activityTitle"
+                android:text="Titolo strano"
+                style="@style/post_title">
+            </TextView>
+
+            <TextView
+                android:id="@+id/postDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="4dp"
+                android:text="Questa è una descrizione fittizia del post.
+            Qui puoi inserire i dettagli del contenuto."
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- Titolo "Percorso" sopra il bottone di espansione -->
+        <TextView
+            android:id="@+id/percorsoTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left"
+            android:layout_marginTop="16dp"
+            android:text="Percorso"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333333" />
+
+        <!-- Pulsante per espandere -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="8dp"
+            android:background="#CCCCCC" />
+
+        <ImageButton
+            android:id="@+id/btn_expand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_expand_more" />
+
+        <!-- Sezione espandibile con lista punti percorso -->
+
+        <LinearLayout
+            android:id="@+id/expandable_section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:paddingVertical="8dp">
+
+            <!-- Container per la lista dei punti del percorso -->
+            <LinearLayout
+                android:id="@+id/route_points_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="8dp" />
+
+            <!-- Primo campo aggiuntivo con icona e testo -->
+            <LinearLayout
+                android:id="@+id/field_one_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/field_one_icon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginEnd="12dp"
+                    android:src="@drawable/ic_blue_dot"
+
+                    />
+
+                <TextView
+                    android:id="@+id/startingPointText"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Punto di partenza"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+            </LinearLayout>
+
+            <!-- Secondo campo aggiuntivo con icona e testo -->
+            <LinearLayout
+                android:id="@+id/field_two_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/field_two_icon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginEnd="12dp"
+                    android:src="@drawable/ic_map_dot"
+                    />
+
+                <TextView
+                    android:id="@+id/endingPointText"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Punto di arrivo"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="8dp"
+                android:background="#CCCCCC" />
+        </LinearLayout>
+
+        <!-- Barra sottile grigia sotto la sezione espandibile -->
+        <View
+            android:id="@+id/bottom_divider"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginVertical="8dp"
+            android:visibility="gone" />
+
+        <!-- Sezione metriche -->
+        <LinearLayout
+            android:id="@+id/metrics_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Spazio in fondo -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="50dp" />
+    </LinearLayout>
+</ScrollView>

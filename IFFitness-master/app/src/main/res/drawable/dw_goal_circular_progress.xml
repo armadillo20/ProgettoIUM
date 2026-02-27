@@ -1,0 +1,30 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- BORDO NERO -->
+    <item>
+        <shape android:shape="ring"
+            android:innerRadiusRatio="3"
+            android:thicknessRatio="8"
+            android:useLevel="false">
+            <size android:width="50dp" android:height="50dp"/>
+            <solid android:color="#272526"/>
+        </shape>
+    </item>
+
+    <item>
+        <rotate xmlns:android="http://schemas.android.com/apk/res/android"
+            android:fromDegrees="270"
+            android:toDegrees="270">
+            <shape android:shape="ring"
+                android:innerRadiusRatio="3"
+                android:thicknessRatio="8"
+                android:useLevel="true">
+                <size android:width="50dp" android:height="50dp"/>
+                <gradient
+                    android:type="sweep"
+                    android:useLevel="true"
+                    android:startColor="#BE3154"
+                    android:endColor="#BE3154"/>
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

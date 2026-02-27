@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Navbar">
+
+    <LinearLayout
+        android:id="@+id/home"
+        style="@style/NavbarContainer">
+
+        <ImageView
+            style="@style/NavbarImage"
+            android:src="@drawable/ic_home"/>
+
+        <TextView
+            style="@style/NavbarText"
+            android:text="Home"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/discipline"
+        style="@style/NavbarContainer">
+
+        <ImageView
+            style="@style/NavbarImage"
+            android:src="@drawable/ic_discipline"/>
+
+        <TextView
+            style="@style/NavbarText"
+            android:text="Discipline"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/obbiettivi"
+        style="@style/NavbarContainer">
+
+        <ImageView
+            style="@style/NavbarImage"
+            android:src="@drawable/ic_obbiettivi"/>
+
+        <TextView
+            style="@style/NavbarText"
+            android:text="Obbiettivi"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/riepilogo"
+        style="@style/NavbarContainer">
+
+        <ImageView
+            style="@style/NavbarImage"
+            android:src="@drawable/ic_riepilogo"/>
+
+        <TextView
+            style="@style/NavbarText"
+            android:text="Riepilogo"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/sfide"
+        style="@style/NavbarContainer">
+
+        <ImageView
+            style="@style/NavbarImage"
+            android:src="@drawable/ic_sfide"/>
+
+        <TextView
+            style="@style/NavbarText"
+            android:text="Sfide"/>
+    </LinearLayout>
+</LinearLayout>

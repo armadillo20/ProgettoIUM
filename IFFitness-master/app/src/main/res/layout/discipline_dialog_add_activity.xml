@@ -1,0 +1,116 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:padding="16dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Titolo"
+    android:textSize="16sp"
+    android:textStyle="bold"/>
+
+<EditText
+    android:id="@+id/TitleInput"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Titolo"
+    android:inputType="text"
+    android:layout_marginStart="4dp"
+    android:layout_marginEnd="14dp"
+    android:textSize="16sp"/>
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Attività"
+    android:textSize="16sp"
+    android:textStyle="bold"/>
+
+<Spinner
+    android:id="@+id/ActivitySpinner"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="8dp"/>
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Data"
+    android:textSize="16sp"
+    android:textStyle="bold"/>
+
+<LinearLayout
+    android:id="@+id/datePicker"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:layout_marginVertical="8dp"
+    android:layout_marginStart="4dp"
+    android:layout_marginEnd="10dp">
+
+    <TextView
+        android:id="@+id/dateText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Seleziona una data"
+        android:textSize="16sp"
+        android:textColor="@android:color/black" />
+
+    <ImageView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/ic_calendar"/>
+</LinearLayout>
+
+    <TextView
+        android:id="@+id/routePickerTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Percorso"
+        android:textSize="16sp"
+        android:textStyle="bold"/>
+
+    <LinearLayout
+        android:id="@+id/routePicker"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginVertical="8dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="10dp">
+
+        <TextView
+            android:id="@+id/routeDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Seleziona un percorso"
+            android:textSize="16sp"
+            android:textColor="@android:color/black" />
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/ic_map"/>
+    </LinearLayout>
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Metriche"
+    android:textSize="16sp"
+    android:textStyle="bold"/>
+
+<LinearLayout
+    android:id="@+id/metricsContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <!-- Qui verranno aggiunti dinamicamente campi per ogni metrica -->
+</LinearLayout>
+</LinearLayout>

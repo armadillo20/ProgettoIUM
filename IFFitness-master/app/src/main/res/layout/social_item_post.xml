@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="16dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@android:color/white"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!--Upper section-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <androidx.cardview.widget.CardView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                app:cardCornerRadius="100dp"
+                app:cardElevation="0dp">
+                <ImageView
+                    android:id="@+id/userIcon"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="user icon"
+                    android:src="@drawable/ic_iffitness" />
+            </androidx.cardview.widget.CardView>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="8dp">
+                <TextView
+                    android:id="@+id/userName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nome Utente"
+                    style="@style/upper_post_text"/>
+                <TextView
+                    android:id="@+id/postTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ciaoooooooooooooooooooooo"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:gravity="start"
+                    style="@style/post_title"/>
+
+            </LinearLayout>
+            <TextView
+                android:id="@+id/daysAgo"
+                style="@style/upper_post_text"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="2 giorni fa"
+                android:paddingStart="5dp"
+                android:textAlignment="viewEnd">
+            </TextView>
+
+            <ImageButton
+                android:id="@+id/optionsButton1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="3DOTS"
+                app:srcCompat="@drawable/ic_dots"
+                android:scaleType="fitCenter"
+                android:background="@android:color/transparent"
+                />
+        </LinearLayout>
+
+        <!--Lower section-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:background="@android:color/darker_gray"
+                android:layout_marginLeft="24dp"
+                android:layout_marginRight="24dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"/>
+            <!--Images and description-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <!-- Images -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp">
+
+                    <ImageView
+                        android:id="@+id/firstImg"
+                        android:layout_width="0dp"
+                        android:layout_height="200dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="15dp"
+                        android:contentDescription="swag"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_iffitness" />
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/imgCountContainer"
+                        android:layout_width="50dp"
+                        android:layout_height="match_parent"
+                        app:cardCornerRadius="40dp"
+                        android:elevation="0dp"
+                        app:cardBackgroundColor="#71797f">
+                        <TextView
+                            android:id="@+id/imgCount"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:text="+2"
+                            android:gravity="center"
+                            android:textSize="25sp">
+                        </TextView>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <ImageButton
+                        android:id="@+id/likeButton"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:padding="3dp"
+                        android:contentDescription="Cuore"
+                        app:srcCompat="@drawable/ic_heart"
+                        android:scaleType="fitCenter"
+                        android:background="@android:color/transparent"
+                        />
+                    <TextView
+                        android:id="@+id/numLike"
+                        android:layout_width="40dp"
+                        android:layout_height="match_parent"
+                        android:paddingStart="3dp"
+                        android:text="sex"
+                        android:gravity="center_vertical"
+                        android:clickable="true"
+                        android:focusable="true">
+                    </TextView>
+                    <ImageButton
+                        android:id="@+id/commentButton"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:padding="3dp"
+                        android:contentDescription="Commenti"
+                        app:srcCompat="@drawable/ic_comment"
+                        android:scaleType="fitCenter"
+                        android:background="@android:color/transparent"
+                        />
+                    <TextView
+                        android:id="@+id/numCommenti"
+                        android:layout_width="40dp"
+                        android:layout_height="match_parent"
+                        android:padding="3dp"
+                        android:text="sex"
+                        android:gravity="center_vertical"
+                        android:clickable="true"
+                        android:focusable="true">
+                    </TextView>
+                </LinearLayout>
+                <!-- Description -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:id="@+id/description"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:focusable="true"
+                        android:text="oooooooooooooooooooooooooooooooooooooooooooooooooo0000000000000oo"
+                        android:textColor="@color/black"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:clickable="true"/>
+
+                    <TextView
+                        android:id="@+id/moreText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:text="altro"
+                        android:visibility="visible"
+                        android:textColor="@color/Cool_grey" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

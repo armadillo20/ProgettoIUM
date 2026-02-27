@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Sfondo trasparente (non necessario ma utile per chiarezza) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent"/>
+        </shape>
+    </item>
+
+    <!-- Riga in basso -->
+    <item android:gravity="bottom">
+        <shape android:shape="rectangle">
+            <size android:height="3dp"/> <!-- Altezza del bordo -->
+            <solid android:color="#FF000000"/> <!-- Colore del bordo -->
+            <corners android:radius="4dp"/>
+        </shape>
+    </item>
+
+</layer-list>
